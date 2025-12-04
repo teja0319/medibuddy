@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+*.md
+API_DOCUMENTATION.md
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp_uploads/*
+!temp_uploads/.gitkeep
+pdfs/*
+!pdfs/.gitkeep
+output/*
+!output/.gitkeep
+
+# Database
+*.db
+medical_reports.db
+
+# Test files
+tests/
+test_*.py
+*_test.py

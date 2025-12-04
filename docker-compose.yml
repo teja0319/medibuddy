@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  medical-parser-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: medical-parser-api
+    ports:
+      - "8090:8090"
+    env_file:
+      - .env
+    volumes:
+      - ./temp_uploads:/app/temp_uploads
+      - ./pdfs:/app/pdfs
+      - ./output:/app/output
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8060/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - medical-parser-network
+
+networks:
+  medical-parser-network:
+    driver: bridge

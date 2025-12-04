@@ -1,0 +1,27 @@
+# requirements-dev.txt
+# Development dependencies for Medical Report Parser API
+
+# Include production dependencies
+-r requirements.txt
+
+# Testing Framework
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+httpx==0.25.1  # For TestClient
+
+# Code Quality
+black==23.11.0          # Code formatter
+pylint==3.0.2           # Linter
+mypy==1.7.0             # Type checker
+isort==5.12.0           # Import sorter
+flake8==6.1.0           # Style guide enforcement
+
+# Security Scanning
+safety==2.3.5           # Dependency vulnerability scanner
+bandit==1.7.5           # Security issue scanner
+
+# Documentation
+mkdocs==1.5.3           # Documentation generator
+mkdocs-material==9.4.14 # Material theme for mkdocs

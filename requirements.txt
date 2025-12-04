@@ -1,0 +1,26 @@
+# Core Web Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+
+# Google Gemini AI
+google-generativeai>=0.3.1
+
+# Azure Cloud Storage
+azure-storage-blob>=12.19.0
+
+# PDF Processing
+PyPDF2>=3.0.1
+pdf2image>=1.16.3
+Pillow>=10.1.0
+
+# Data Validation & Settings
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# HTTP & File Handling
+httpx>=0.25.1
+aiofiles>=23.2.1
+python-multipart>=0.0.6
+
+# Database (if needed)
+SQLAlchemy>=2.0.23

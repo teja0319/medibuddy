@@ -21,7 +21,7 @@ class Settings:
 
         # Server Configuration
         self.host: str = os.getenv("HOST", "0.0.0.0")
-        self.port: int = int(os.getenv("PORT", "8090"))
+        self.port: int = int(os.getenv("PORT", "8060"))
         self.log_level: str = os.getenv("LOG_LEVEL", "INFO")
 
         # CORS Configuration

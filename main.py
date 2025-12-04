@@ -32,8 +32,8 @@ def main():
     parser.add_argument(
         "--port",
         type=int,
-        default=8090,
-        help="Port to bind to (default: 8090)"
+        default=8060,
+        help="Port to bind to (default: 8060)"
     )
     parser.add_argument(
         "--reload",

@@ -71,7 +71,7 @@ AZURE_CONTAINER_NAME=apilog
 
 # API Server Configuration
 HOST=0.0.0.0
-PORT=8090
+PORT=8060
 
 # CORS Settings
 CORS_ORIGINS=*
@@ -88,15 +88,15 @@ python3 main.py --prod
 ```
 
 The API will be available at:
-- **API Documentation:** http://localhost:8090/docs
-- **Health Check:** http://localhost:8090/health
+- **API Documentation:** http://localhost:8060/docs
+- **Health Check:** http://localhost:8060/health
 
 ## API Usage
 
 ### Parse Medical Report
 
 ```bash
-curl -X POST "http://localhost:8090/api/v1/medical-reports" \
+curl -X POST "http://localhost:8060/api/v1/medical-reports" \
   -H "Content-Type: multipart/form-data" \
   -F "file=@/path/to/medical-report.pdf" \
   -F "test_names=HB,BP,Glucose,Age,Sex"
@@ -127,7 +127,7 @@ The API understands common medical terminology:
 ### Get All Fields (No Filtering)
 
 ```bash
-curl -X POST "http://localhost:8090/api/v1/medical-reports" \
+curl -X POST "http://localhost:8060/api/v1/medical-reports" \
   -H "Content-Type: multipart/form-data" \
   -F "file=@/path/to/medical-report.pdf"
 ```
@@ -157,7 +157,7 @@ docker build -t medical-parser-api .
 
 # Run container
 docker run -d \
-  -p 8090:8090 \
+  -p 8060:8060 \
   --env-file .env \
   --name medical-parser \
   medical-parser-api
@@ -243,8 +243,8 @@ mypy server/
 ### Port Already in Use
 
 ```bash
-# Find and kill process using port 8090
-lsof -ti:8090 | xargs kill -9
+# Find and kill process using port 8060
+lsof -ti:8060 | xargs kill -9
 ```
 
 ### Poppler Not Found

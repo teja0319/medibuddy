@@ -30,11 +30,11 @@ ENV PYTHONPATH=/app
 ENV PYTHONUNBUFFERED=1
 
 # Expose port
-EXPOSE 8090
+EXPOSE 8060
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=10s --retries=3 --start-period=40s \
-    CMD curl -f http://localhost:8090/health || exit 1
+    CMD curl -f http://localhost:8060/health || exit 1
 
 # Run the application in production mode
-CMD ["python3", "main.py", "--prod", "--host", "0.0.0.0", "--port", "8090"]
+CMD ["python3", "main.py", "--prod", "--host", "0.0.0.0", "--port", "8060"]
